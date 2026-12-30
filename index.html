@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wisata BUMDes Optimis - Desa Sembung</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Wisata <span>Desa Sembung</span></a>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#tentang">Tentang</a></li>
+                    <li><a href="#destinasi">Destinasi</a></li>
+                    <li><a href="#galeri">Galeri</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="badge">BUMDes Optimis • Desa Sembung</span>
+            <h1>Pesona Wisata &amp; Kuliner Desa Sembung</h1>
+            <p>Nikmati keindahan alam pedesaan, serunya memancing bersama keluarga, serta hidangan ikan bakar segar khas Desa Sembung.</p>
+            <div class="hero-buttons">
+                <a href="#destinasi" class="btn btn-primary">Jelajahi Destinasi</a>
+                <a href="#kontak" class="btn btn-outline">Hubungi Kami</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami -->
+    <section id="tentang" class="section">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2>Tentang Wisata BUMDes Optimis</h2>
+                <p>Website ini dikembangkan sebagai media promosi dan informasi paket wisata yang dikelola oleh <strong>BUMDes Optimis Desa Sembung</strong>. Tujuan utamanya adalah memperkenalkan potensi wisata lokal, meningkatkan perekonomian desa, serta memudahkan wisatawan menemukan informasi destinasi dan reservasi.</p>
+                <ul class="feature-list">
+                    <li>✓ Destinasi ramah keluarga dan edukatif</li>
+                    <li>✓ Kuliner ikan bakar segar langsung dari kolam</li>
+                    <li>✓ Dikelola secara profesional oleh masyarakat desa</li>
+                </ul>
+            </div>
+            <div class="about-card">
+                <h3>Informasi Kunjungan</h3>
+                <p><strong>Lokasi:</strong> Desa Sembung, Kec. Banyuputih, Kab. Batang</p>
+                <p><strong>Jam Buka:</strong> Setiap Hari, 08.00 – 17.00 WIB</p>
+                <p><strong>Pengelola:</strong> BUMDes Optimis Desa Sembung</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinasi Section -->
+    <section id="destinasi" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Destinasi &amp; Paket Wisata</h2>
+                <p>Pilih pengalaman terbaik selama berkunjung ke Desa Sembung.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filter-group" id="dest-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="kuliner-rekreasi">Kuliner &amp; Rekreasi</button>
+                <button class="filter-btn" data-filter="edukasi">Wisata Edukasi</button>
+                <button class="filter-btn" data-filter="alam">Wisata Alam</button>
+            </div>
+
+            <!-- Destination Cards Grid (Diisi otomatis oleh JavaScript) -->
+            <div class="card-grid" id="destinations-grid"></div>
+        </div>
+    </section>
+
+    <!-- Galeri Section -->
+    <section id="galeri" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Galeri Foto</h2>
+                <p>Dokumentasi suasana dan aktivitas di Wisata Desa Sembung.</p>
+            </div>
+
+            <div class="filter-group" id="gallery-filters">
+                <button class="gallery-filter-btn active" data-gfilter="all">Semua</button>
+                <button class="gallery-filter-btn" data-gfilter="pemancingan">Pemancingan</button>
+                <button class="gallery-filter-btn" data-gfilter="edukasi">Edukasi</button>
+            </div>
+
+            <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <img class="lightbox-img" id="lightbox-img" src="" alt="Preview">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="section bg-dark text-white">
+        <div class="container contact-grid">
+            <div>
+                <h2>Hubungi &amp; Reservasi</h2>
+                <p>Ingin memesan paket wisata rombongan, family gathering, atau reservasi tempat makan di pemancingan? Hubungi admin BUMDes Optimis.</p>
+            </div>
+            <div class="contact-info">
+                <p><strong>WhatsApp Admin:</strong> 08xx-xxxx-xxxx</p>
+                <p><strong>Email:</strong> info@wisatadesasembung.id</p>
+                <p><strong>Alamat:</strong> Desa Sembung, Batang, Jawa Tengah</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Wisata BUMDes Optimis - Desa Sembung. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
